@@ -1,0 +1,33 @@
+name: university_data_application
+description: University data management app with students, courses, assignments, faculty, login/register, guest mode
+
+# This prevents accidental publishing to pub.dev
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.19.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core icons for iOS style
+  cupertino_icons: ^1.0.5
+
+  # Local storage for saving login info
+  shared_preferences: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Assets folder
+  assets:
+    - assets/images/
